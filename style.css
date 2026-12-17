@@ -1,0 +1,76 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0f172a;color:#e2e8f0}
+header{background:#020617;color:white;display:flex;justify-content:space-between;align-items:center;padding:16px 32px;position:sticky;top:0;z-index:100;border-bottom:2px solid #00e5ff}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}.logo span{color:#a3e635}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:#cbd5e1;text-decoration:none;font-weight:600}
+.nav-links a:hover{color:#00e5ff}
+#themeBtn{padding:8px 16px;border:none;border-radius:20px;background:#a3e635;font-weight:bold;cursor:pointer}
+.hero{display:flex;gap:40px;justify-content:space-between;align-items:center;padding:50px 50px;max-width:1400px;margin:0 auto}
+.hero-left{flex:1.2}
+.badge{background:#1e293b;border:1px solid #00e5ff;color:#00e5ff;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:58px;line-height:1.05;margin:18px 0 12px;color:white}
+.hero h1 span{color:#00e5ff}
+.hero p{color:#94a3b8;font-size:17px;line-height:1.6}
+.by{color:white !important;margin-top:10px}
+.hero-btns{display:flex;gap:12px;margin:20px 0;flex-wrap:wrap}
+.btn-start{background:#a3e635;color:#020617;border:none;padding:13px 28px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
+.btn-voice{background:transparent;border:2px solid #00e5ff;color:#00e5ff;padding:11px 22px;border-radius:12px;font-weight:700;cursor:pointer}
+.mini-stats{display:flex;gap:20px;margin-top:20px}
+.mini-stats div{background:#1e293b;padding:14px 20px;border-radius:12px;text-align:center;border:1px solid #334155}
+.mini-stats b{display:block;font-size:22px;color:white}
+.mini-stats span{font-size:12px;color:#94a3b8}
+.hero-right{flex:0.8}
+.robot-card{background:#1e293b;border:2px solid #00e5ff;border-radius:20px;padding:28px;text-align:center;box-shadow:0 0 30px rgba(0,229,255,0.25)}
+.robot-face{font-size:90px;animation:float 2s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.robot-card h3{color:white;letter-spacing:2px;margin:8px 0}
+.online{color:#a3e635;font-weight:bold}
+.robot-bar{background:#0f172a;height:10px;border-radius:10px;margin:14px 0;overflow:hidden}
+#heroBar{background:#a3e635;height:100%;width:70%}
+.robot-says{background:#0f172a;padding:12px;border-radius:10px;color:#e2e8f0;font-style:italic}
+.interview-sec{max-width:1400px;margin:20px auto;padding:0 50px}
+.sec-head h2{color:white;font-size:28px}.sec-head p{color:#94a3b8;margin:6px 0 16px}
+.interview-grid{display:flex;gap:20px;align-items:flex-start}
+.chat-panel{flex:2;background:#1e293b;border:1px solid #334155;border-radius:18px;padding:22px}
+.chat-top{display:flex;justify-content:space-between;font-weight:bold;color:white;margin-bottom:14px}
+.live-dot{color:#f87171}
+.msg{padding:13px;border-radius:12px;margin-bottom:12px;line-height:1.5}
+.robot-msg{background:#0f172a;border-left:4px solid #00e5ff}
+.you-msg{background:#14532d;border-left:4px solid #a3e635}
+.progress-wrap{margin:14px 0;color:#cbd5e1}
+.right{float:right}
+.progress{background:#0f172a;height:10px;border-radius:10px;margin-top:8px;overflow:hidden}
+#progressBar{background:linear-gradient(90deg,#00e5ff,#a3e635);height:100%;width:0%;transition:0.5s}
+.chat-panel input{width:100%;padding:13px;margin:8px 0;background:#0f172a;border:1px solid #334155;border-radius:10px;color:white;font-size:15px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap}
+.b1{background:#a3e635;color:#020617;border:none;padding:11px 20px;border-radius:10px;font-weight:800;cursor:pointer}
+.b2{background:#00e5ff;color:#020617;border:none;padding:11px 20px;border-radius:10px;font-weight:800;cursor:pointer}
+.b3{background:transparent;border:2px solid #94a3b8;color:white;padding:9px 18px;border-radius:10px;font-weight:700;cursor:pointer}
+#feedback{margin-top:12px;font-weight:bold;color:#a3e635}
+#finalResult{margin-top:15px;background:#a3e635;color:#020617;padding:18px;border-radius:12px;font-weight:800;display:none;text-align:center;font-size:17px;line-height:1.6}
+.side-panel{flex:1;background:#1e293b;border:1px solid #334155;border-radius:18px;padding:20px}
+.side-panel h3{color:white;margin-bottom:14px}
+.step{display:flex;gap:14px;background:#0f172a;padding:14px 14px;border-radius:14px;margin-bottom:12px;align-items:flex-start}
+.step b{background:#00e5ff;color:#020617;min-width:38px;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:17px;margin-top:2px}
+.step p{color:#cbd5e1;font-size:14.5px;line-height:1.5;margin:0}
+.step p b{background:none;color:white;width:auto;height:auto;display:inline;border-radius:0;font-size:14.5px;margin:0}
+.tip{background:#422006;border:1px solid #f59e0b;padding:12px;border-radius:12px;color:#fde68a;font-size:14px;margin-top:10px;line-height:1.5}
+.company-sec{max-width:1400px;margin:30px 50px;background:#1e293b;border:1px solid #334155;border-radius:18px;padding:24px}
+.company-sec h2{color:white}.company-sec p{color:#94a3b8;margin:6px 0 14px}
+.company-flex{display:flex;gap:10px;flex-wrap:wrap}
+.company-flex input{flex:1;min-width:200px;padding:12px;background:#0f172a;border:1px solid #334155;border-radius:10px;color:white}
+.add-btn{background:#00e5ff;color:#020617;border:none;padding:12px 22px;border-radius:10px;font-weight:800;cursor:pointer}
+#addResult{margin-top:10px;font-weight:bold;color:#a3e635}
+.about-sec{max-width:1400px;margin:20px 50px;background:#1e293b;border-radius:18px;padding:24px;text-align:center;border:1px solid #334155}
+.about-sec h2{color:white}.about-sec p{color:#94a3b8;margin-top:8px;line-height:1.6}
+footer{background:#020617;color:#94a3b8;text-align:center;padding:20px;border-top:2px solid #00e5ff}
+footer a{color:#a3e635;text-decoration:none;font-weight:bold}
+body.light{background:#f1f5f9;color:#0f172a}
+body.light header{background:white;border-bottom-color:#0891b2}
+body.light .logo,body.light .hero h1,body.light .sec-head h2,body.light .company-sec h2,body.light .about-sec h2{color:#0f172a}
+body.light .hero p,body.light .sec-head p,body.light .company-sec p,body.light .about-sec p{color:#475569}
+body.light .robot-card,body.light .chat-panel,body.light .side-panel,body.light .company-sec,body.light .about-sec,body.light .mini-stats div{background:white;border-color:#e2e8f0}
+body.light .robot-msg,body.light .you-msg,body.light .step,body.light .robot-says,body.light .progress,body.light .chat-panel input,body.light .company-flex input{background:#f1f5f9;color:#0f172a}
+body.light .nav-links a{color:#334155}
+@media(max-width:850px){.hero{flex-direction:column;padding:30px 20px}.hero h1{font-size:40px}.interview-grid{flex-direction:column}header{flex-direction:column;gap:10px}.company-sec,.about-sec{margin:20px 15px}.interview-sec{padding:0 15px}}

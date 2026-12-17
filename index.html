@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUJJI - Interviewer - Gangadevi Chakala</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🤖 BUJJI <span>INTERVIEWER</span></div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#interview">Interview</a>
+    <a href="#ask">Ask Bujji</a>
+    <a href="#company">Company</a>
+    <button id="themeBtn">☀️ Light</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-left">
+    <span class="badge">● LIVE BUJJI • MAJOR PROJECT 2</span>
+    <h1>Meet Your<br><span>Bujji</span><br>Interviewer.</h1>
+    <p>Hi! I am Bujji! Your cute friend! I will ask you questions with my voice, listen to your answers and give you instant score. You can also ask me any question!</p>
+    <p class="by">By <b>Gangadevi Chakala</b> | B.Tech CSE Final Year</p>
+    <div class="hero-btns">
+      <button class="btn-start" onclick="startInterview()">▶ Start Interview</button>
+      <button class="btn-voice" onclick="robotSpeak('Hi Gangadevi! I am Bujji! Your cute friend! Are you ready for your interview?')">🔊 Bujji Voice Test</button>
+    </div>
+    <div class="mini-stats">
+      <div><b>15</b><span>Questions</span></div>
+      <div><b>150</b><span>Marks</span></div>
+      <div><b>Any Q</b><span> Internet</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="robot-card">
+      <div class="robot-face">🤖</div>
+      <h3>BUJJI-01</h3>
+      <p>Status: <span class="online">● Online & Ready</span></p>
+      <div class="robot-bar"><div id="heroBar"></div></div>
+      <p class="robot-says" id="heroSay">"Hello! I am Bujji! I am ready to take your interview!"</p>
+    </div>
+  </div>
+</section>
+
+<section class="interview-sec" id="interview">
+  <div class="sec-head">
+    <h2>🎤 Live Interview Room - Score Only Here!</h2>
+    <p>Bujji will ask questions - You answer! Score is only for Interview Questions!</p>
+  </div>
+
+  <div class="interview-grid">
+    <div class="chat-panel">
+      <div class="chat-top"><span>🤖 Bujji</span><span class="live-dot">● LIVE</span></div>
+      <div class="msg robot-msg">🤖 <b>Bujji:</b> <span id="robotQuestion">Click Start Interview - I will ask you a question!</span></div>
+      <div class="msg you-msg">👩 <b>You:</b> <span id="youAnswerShow">Your answer will appear here!</span></div>
+      <div class="progress-wrap">
+        <p>Question <b><span id="qNum">0</span> / 15</b> <span class="right">Score: <b id="liveScore">0</b> / 150</span></p>
+        <div class="progress"><div id="progressBar"></div></div>
+      </div>
+      <input type="text" id="answerInput" placeholder="Type your answer here... Example: I am Gangadevi...">
+      <div class="btn-row">
+        <button onclick="submitAnswer()" class="b1">Submit Answer →</button>
+        <button onclick="startListening()" class="b2">🎤 Speak with Mic</button>
+        <button onclick="repeatQuestion()" class="b3">🔊 Listen Again</button>
+      </div>
+      <div id="feedback"></div>
+      <div id="finalResult"></div>
+    </div>
+
+    <div class="side-panel">
+      <h3>📋 How It Works?</h3>
+      <div class="step"><b>1</b><p><b>Start</b><br>Click Start Interview</p></div>
+      <div class="step"><b>2</b><p><b>Listen</b><br>Bujji asks questions with voice</p></div>
+      <div class="step"><b>3</b><p><b>Answer</b><br>Type your answer or speak with mic</p></div>
+      <div class="step"><b>4</b><p><b>Score</b><br>Get instant score and report at the end</p></div>
+      <div class="tip">💡 <b>Tip:</b> If your answer contains the keyword, you will get more marks! Example: For Java question, say Java!</div>
+    </div>
+  </div>
+</section>
+
+<section class="company-sec" id="ask">
+  <h2>💬 Ask Bujji Anything - No Score - Just Chat!</h2>
+  <p>Ask in English, Telugu, Hindi or Urdu - Bujji will reply in the same language! No Score for Casual Chat! Bujji searches Internet for any question!</p>
+  <div class="company-flex">
+    <input type="text" id="freeQuestion" placeholder="Ask anything... Ex: Hi Bujji / What is Java? / Ela unnav Bujji? / Tell me a joke">
+    <button onclick="askRobotFree()" class="add-btn">Ask Bujji →</button>
+    <button onclick="startListeningFree()" class="add-btn" style="background:#a3e635">🎤 Speak</button>
+  </div>
+  <div id="freeAnswer" style="margin-top:14px;background:#0f172a;padding:14px;border-radius:12px;color:#e2e8f0;font-size:16px;line-height:1.6;display:none"></div>
+  <p style="margin-top:10px;font-size:13px">Try: Hi Bujji / Tell me a joke / I am sad / What is black hole? / Ela unnav Bujji? / Kaise ho Bujji?</p>
+</section>
+
+<section class="company-sec" id="company">
+  <h2>🏢 Company Panel - Add Question</h2>
+  <p>Companies can add new interview questions here!</p>
+  <div class="company-flex">
+    <input type="text" id="newQuestion" placeholder="New Question - Example: What is Python?">
+    <input type="text" id="newKeyword" placeholder="Keyword - Example: Python">
+    <button onclick="addQuestion()" class="add-btn">Add Question +</button>
+  </div>
+  <p id="addResult"></p>
+</section>
+
+<section class="about-sec">
+  <h2>👩‍💻 About This Project</h2>
+  <p><b>BUJJI - Interviewer</b> is a Major Project by <b>Gangadevi Chakala</b> - B.Tech CSE Final Year. Bujji is your cute friend! Bujji conducts interviews with voice. Score is only for Interview Questions. Students can ask any question and Bujji answers from Internet. Companies can add questions. Built using HTML, CSS & JavaScript + Voice Technology + Internet Search.</p>
+</section>
+
+<footer>
+  <p>© 2026 Gangadevi Chakala | BUJJI - Interviewer | Major Project</p>
+  <p>
+    <a href="https://github.com/Ganga34" target="_blank">GitHub</a> |
+    <a href="https://www.linkedin.com/in/gangadevi-chakala-672683335" target="_blank">LinkedIn</a> |
+    <a href="https://ganga34.github.io/my-portfolio/" target="_blank">My Portfolio</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
